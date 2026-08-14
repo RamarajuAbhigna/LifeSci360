@@ -1,0 +1,75 @@
+:root,
+[data-theme=army] {
+  --lc-bg: #0b1326;
+  --lc-surface-1: rgba(19, 27, 46, 0.75);
+  --lc-surface-2: rgba(23, 31, 51, 0.75);
+  --lc-glass-border: rgba(255, 255, 255, 0.08);
+  --lc-glass-blur: 20px;
+  --lc-text: #e8edf5;
+  --lc-text-muted: #93a0b8;
+  --lc-heading: #f4f7fb;
+  --lc-border: rgba(255, 255, 255, 0.08);
+  --lc-primary: #4cd7f6;
+  --lc-primary-rgb: 76, 215, 246;
+  --lc-primary-contrast: #003640;
+  --lc-primary-hover: #74e2fa;
+  --lc-success: #34d399;
+  --lc-warning: #fbbf24;
+  --lc-danger: #f87171;
+  --lc-info: #60a5fa;
+  --lc-radius-sm: 0.25rem;
+  --lc-radius-lg: 0.5rem;
+  --lc-shadow-card: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme=light] {
+  --lc-bg: #f7f9fb;
+  --lc-surface-1: #ffffff;
+  --lc-surface-2: #ffffff;
+  --lc-glass-border: #e6e8ea;
+  --lc-glass-blur: 0px;
+  --lc-text: #16202b;
+  --lc-text-muted: #3d4d5e;
+  --lc-heading: #0f1720;
+  --lc-border: #e6e8ea;
+  --lc-primary: #0891b2;
+  --lc-primary-rgb: 8, 145, 178;
+  --lc-primary-contrast: #ffffff;
+  --lc-primary-hover: #0a7a91;
+  --lc-success: #16a34a;
+  --lc-warning: #d97706;
+  --lc-danger: #dc2626;
+  --lc-info: #2563eb;
+  --lc-radius-sm: 0.25rem;
+  --lc-radius-lg: 0.5rem;
+  --lc-shadow-card: 0 1px 3px rgba(16, 24, 32, 0.08);
+}
+
+:root {
+  --lc-font-heading: 'Outfit', sans-serif;
+  --lc-font-body: 'Inter', sans-serif;
+  --lc-font-mono: 'JetBrains Mono', monospace;
+}
+
+:root {
+  --bs-body-bg: var(--lc-bg);
+  --bs-body-color: var(--lc-text);
+  --bs-body-font-family: var(--lc-font-body);
+  --bs-heading-color: var(--lc-heading);
+  --bs-secondary-color: var(--lc-text-muted);
+  --bs-tertiary-color: var(--lc-text-muted);
+  --bs-primary: var(--lc-primary);
+  --bs-primary-rgb: var(--lc-primary-rgb);
+  --bs-link-color: var(--lc-primary);
+  --bs-link-color-rgb: var(--lc-primary-rgb);
+  --bs-link-hover-color: var(--lc-primary-hover);
+  --bs-border-color: var(--lc-border);
+  --bs-border-radius: var(--lc-radius-sm);
+  --bs-border-radius-sm: var(--lc-radius-sm);
+  --bs-border-radius-lg: var(--lc-radius-lg);
+  --bs-border-radius-xl: var(--lc-radius-lg);
+  --bs-success: var(--lc-success);
+  --bs-warning: var(--lc-warning);
+  --bs-danger: var(--lc-danger);
+  --bs-info: var(--lc-info);
+}

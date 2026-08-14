@@ -1,0 +1,111 @@
+.public-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background: var(--lc-surface-1);
+  backdrop-filter: blur(var(--lc-glass-blur));
+  -webkit-backdrop-filter: blur(var(--lc-glass-blur));
+  border-bottom: 1px solid var(--lc-glass-border);
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 232px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--lc-surface-1);
+  backdrop-filter: blur(var(--lc-glass-blur));
+  -webkit-backdrop-filter: blur(var(--lc-glass-blur));
+  border-right: 1px solid var(--lc-glass-border);
+  z-index: 1030;
+  transform: translateX(-100%);
+  transition: transform 0.2s ease;
+}
+.app-sidebar.is-open {
+  transform: translateX(0);
+}
+@media (min-width: 992px) {
+  .app-sidebar {
+    transform: translateX(0);
+  }
+}
+
+.app-sidebar-brand {
+  border-bottom: 1px solid var(--lc-border);
+  min-height: 64px;
+}
+
+.app-sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.app-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--lc-radius-sm);
+  color: var(--lc-text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.app-sidebar-link:hover {
+  background: var(--lc-glass-border);
+  color: var(--lc-text);
+}
+.app-sidebar-link.is-active {
+  background: rgba(var(--lc-primary-rgb), 0.14);
+  color: var(--lc-primary);
+}
+
+.app-sidebar-footer {
+  border-top: 1px solid var(--lc-border);
+}
+
+.app-sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 7, 18, 0.55);
+  z-index: 1025;
+}
+
+.app-shell-main {
+  min-height: 100vh;
+}
+@media (min-width: 992px) {
+  .app-shell-main {
+    margin-left: 232px;
+  }
+}
+
+.app-shell-topbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--lc-border);
+  position: sticky;
+  top: 0;
+  z-index: 1010;
+  background-color: var(--lc-surface-1);
+  backdrop-filter: blur(var(--lc-glass-blur));
+  -webkit-backdrop-filter: blur(var(--lc-glass-blur));
+}
+
+.app-shell-content {
+  min-height: 100%;
+}

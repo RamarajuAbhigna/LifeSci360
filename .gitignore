@@ -1,0 +1,17 @@
+# Maven build outputs
+**/target/
+*.class
+
+# IDE and Project settings
+.idea/
+*.iml
+*.iws
+
+# Node dependencies and build outputs
+node_modules/
+dist/
+.env.local
+.env.*.local
+
+# Logs and temp files
+*.log

@@ -1,0 +1,132 @@
+.landing-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 5.5rem 0 6rem;
+}
+.landing-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 15% 20%, rgba(var(--lc-primary-rgb), 0.18), transparent 45%), radial-gradient(circle at 85% 10%, rgba(var(--lc-primary-rgb), 0.12), transparent 40%);
+}
+
+.hero-eyebrow {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--lc-primary);
+  font-weight: 600;
+}
+
+.hero-title {
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-subtitle {
+  color: var(--lc-text-muted);
+  font-size: 1.15rem;
+  max-width: 640px;
+}
+
+.feature-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  height: 100%;
+}
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(var(--lc-primary-rgb), 0.4);
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--lc-radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  background: rgba(var(--lc-primary-rgb), 0.12);
+  color: var(--lc-primary);
+}
+
+.landing-footer {
+  border-top: 1px solid var(--lc-border);
+  color: var(--lc-text-muted);
+  font-size: 0.875rem;
+}
+
+.capability-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--lc-text-muted);
+  border: 1px solid var(--lc-border);
+  background: var(--lc-surface-1);
+}
+.capability-pill svg {
+  color: var(--lc-primary);
+}
+
+.role-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.role-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(var(--lc-primary-rgb), 0.4);
+}
+
+.role-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--lc-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  background: rgba(var(--lc-primary-rgb), 0.12);
+  color: var(--lc-primary);
+}
+
+.cta-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 3rem 2rem;
+}
+.cta-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 50% 0%, rgba(var(--lc-primary-rgb), 0.14), transparent 60%);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in-up {
+  animation: fade-in-up 0.6s ease both;
+}
+
+.fade-in-up-delay-1 {
+  animation-delay: 0.08s;
+}
+
+.fade-in-up-delay-2 {
+  animation-delay: 0.16s;
+}
+
+.fade-in-up-delay-3 {
+  animation-delay: 0.24s;
+}

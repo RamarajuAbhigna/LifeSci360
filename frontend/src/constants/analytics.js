@@ -1,0 +1,2 @@
+// Source file analytics.
+export const ANALYTICS_VIEW_ROLES = ['ADMIN', 'CLINICAL_TRIAL_MANAGER', 'DATA_MANAGER', 'REGULATORY_OFFICER'];

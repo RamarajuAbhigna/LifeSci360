@@ -1,0 +1,33 @@
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--lc-bg);
+  color: var(--lc-text);
+  font-family: var(--lc-font-body);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+  font-family: var(--lc-font-heading);
+  color: var(--lc-heading);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--lc-primary);
+}
+
+::selection {
+  background: rgba(var(--lc-primary-rgb), 0.35);
+}
+
+.required-asterisk {
+  color: var(--lc-danger);
+  margin-left: 2px;
+}
